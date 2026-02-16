@@ -1,0 +1,8 @@
+requests
+pandas
+geopandas
+matplotlib
+contextily
+shapely
+folium
+flask

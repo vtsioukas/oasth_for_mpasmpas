@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data and Logs
+all_stops_master.json
+*.txt
+!requirements.txt
+moovit_source.html
+*.csv
+!oasth_line_6_stops.csv
+!oasth_line_1n_stops.csv
+
+# Images and Maps
+*.png
+*.jpg
+*.html
+!oasth_line_6.html
+
+# IDEs
+.idea/
+.vscode/
+.gradle/
+build/
+out/
